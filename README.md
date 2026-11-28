@@ -1,4 +1,4 @@
-# 수결 v0.4
+# 수결 v0.5
 
 One unified, camera-first experience. Add a second hand on the same device, or optionally scan a QR with another device. No account, room creation screen, chatbot, manual line editing or confirmation step.
 
@@ -16,3 +16,6 @@ Four upstream public example images successfully ran through actual browser infe
 
 ## Deployment
 GitHub Pages main branch, static assets including the ONNX model. No server-side inference.
+
+## Reading experience (v0.5)
+Deterministic multi-feature rules in reading.js. Combines the direction profile of the head line, visible extent, relative start proximity to the life line, heart-line endpoint and curvature, and observed life-line reach. Thresholds are heuristic, not validated personality measures. Similar shape evidence can produce similar interpretations; no random text selection. Each scene displays a short reading, with numerical evidence behind an optional sheet.
